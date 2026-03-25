@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoPremium | Full Animations</title>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="intro">
+        <div class="intro-content">
+            <div class="card-anim" data-aos="zoom-in" data-aos-duration="1500">
+                
+                <div class="card-shadow"></div>
+            </div>
+            <h1 class="fill-text">Mars IT school</h1>
+        </div>
+    </div>
+
+    <div id="content">
+        <nav data-aos="fade-down" data-aos-duration="1000">
+            <div class="logo">Mars<span>IT school</span></div>
+            <ul>
+                <li>Mars</li>
+                <li>It</li>
+                <li class="btn">school</li>
+                <li>Boshqacha</li>
+            </ul>
+        </nav>
+
+        <section class="hero">
+            <h2 data-aos="fade-right" data-aos-delay="500">Uzbeklar Dunyosi</h2>
+            <p data-aos="fade-right" data-aos-delay="700">Tezlik va qulaylikning uyg'unligi.</p>
+            <div class="hero-car" data-aos="fade-up" data-aos-delay="900">
+                <img src="https://getmecar.ru/wp-content/uploads/2023/11/23-1-9.png" alt="Car">
+            </div>
+        </section>
+
+        <section class="car-grid">
+            <h3 data-aos="zoom-in">moshinalar</h3>
+            <div class="container">
+                <div class="car-box" data-aos="flip-left" data-aos-duration="1000">
+                    <img src="https://img03.platesmania.com/190905/m/13447178.jpg" alt="Lambo">
+                    <h4>dadamni  moshinalari shu</h4>
+                </div>
+                <div class="car-box" data-aos="flip-right" data-aos-delay="200">
+                    <img src="https://www.gazeta.uz/media/img/2022/03/5WxAOi16462942054458_b.jpg" alt="Ferrari">
+                    <h4>Tahoe</h4>
+                </div>
+                <div class="car-box" data-aos="zoom-in-up" data-aos-delay="400">
+                    <img src="https://uz.kursiv.media/wp-content/uploads/2025/10/photo_2025-10-14_11-21-01-1280x720.jpg" alt="Porsche">
+                    <h4>Musur</h4>
+                </div>
+                <div class="car-box" data-aos="fade-up" data-aos-delay="600">
+                    <img src="https://www.chevrolet.uz/assets/images/equinox/colours/2.png" alt="BMW">
+                    <h4>Legenda</h4>
+                </div>
+            </div>
+        </section>
+    </div>
+    
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: false, // Skroll qilganda qayta-qayta ishlaydi
+            mirror: true
+        });
+
+        // Intro tugashini kutish
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                document.getElementById('intro').style.transform = 'translateY(-100%)';
+                document.getElementById('intro').style.transition = '1.2s cubic-bezier(0.7, 0, 0.3, 1)';
+            }, 3000);
+        });
+    </script>
+</body>
+</html>
